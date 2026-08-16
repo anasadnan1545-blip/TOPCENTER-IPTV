@@ -1,0 +1,7 @@
+{
+  "name": "Top Center IPTV",
+  "description": "Top Center IPTV live streaming, activation system, channel guide, and VOD player powered by Gemini AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
